@@ -1,0 +1,18 @@
+# IDE / Editor
+.idea/
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env.local
+
+# Logs & local runtime data
+aiwatcher_log/
+local_data/
+
+# OS files
+.DS_Store
+Thumbs.db

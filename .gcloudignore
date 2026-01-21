@@ -1,0 +1,16 @@
+.gcloudignore
+.git
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+aiwatcher_log/
+local_data/
+tests/
+.env.local
+.idea/
+.claude/
