@@ -16,3 +16,7 @@ local_data/
 # OS files
 .DS_Store
 Thumbs.db
+
+
+# GCP keys
+src/aiwatcher-*.json
